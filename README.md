@@ -17,3 +17,9 @@ Example:
 ```
 C:\Users\User\AppData\Local\Google\Chrome\User Data\Profile 1
 ```
+
+4. Install playwright
+```
+pip install playwright
+playwright install
+```
