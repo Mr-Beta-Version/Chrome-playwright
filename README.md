@@ -23,3 +23,17 @@ C:\Users\User\AppData\Local\Google\Chrome\User Data\Profile 1
 pip install playwright
 playwright install
 ```
+
+5. Automate NOw
+```
+from playwright.sync_api import sync_playwright
+
+with sync_playwright() as p:
+    browser = p.chromium.launch_persistent_context(
+        user_data_dir="/home/your_username/.config/google-chrome",
+        headless=False
+    )
+
+    page = browser.new_page()
+    page.goto("https://facebook.com")
+```
